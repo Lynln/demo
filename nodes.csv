@@ -1,0 +1,954 @@
+id:ID,text,type,:LABEL
+53d620d1b1fa,城市消防站用地边界,SUB,SUB
+57dee56a7249,距离,PROP,PROP
+f0add72fa830,不小于,COMP,COMP
+9a6aab9761c6,50m,VAL,VAL
+a57170439c30,不应,CONS,CONS
+1152226e50ec,城市消防站用地边界距离加油站、加气站、加油加气合建站不小于50m,TARGET,TARGET
+8d62f2ac2f59,1.0.7-1,REF,REF
+5b773ded2476,城市消防站用地边界距离加油站、加气站、加油加气合建站,COND,COND
+1c2130c86637,加油站,SUB,SUB
+4e952c494394,加气站,SUB,SUB
+03ef58fd88b9,加油加气合建站,SUB,SUB
+f25ff0f08ea2,200m,VAL,VAL
+e4463b211c01,城市消防站用地边界距离甲、乙类厂房和易燃易爆危险品储存场所不小于200m,TARGET,TARGET
+2d6cf54bafb9,甲、乙类厂房和易燃易爆危险品储存场所,SUB,SUB
+22b8d1938b8a,和,LOG,LOG
+d618838040a3,城市消防站执勤车辆的主出入口,SUB,SUB
+7d67c9aea1ae,城市消防站执勤车辆的主出入口距离人员密集的大型公共建筑的主要疏散出口不小于50m,TARGET,TARGET
+6ad35fead024,人员密集的大型公共建筑的主要疏散出口,SUB,SUB
+5ac7a69f9471,消防救援口,SUB,SUB
+b2336560b210,数量,PROP,PROP
+9651d1825af9,2个,VAL,VAL
+5a08ab2d283c,不应少于,COMP,COMP
+219c42db0520,消防救援口的数量不应少于2个,TARGET,TARGET
+06a45161e231,沿外墙的每个防火分区在对应消防救援操作面范围内设置的消防救援口不应少于2个,RuleClause,RuleClause
+0ed2f6c97ba1,沿外墙的每个防火分区在对应消防救援操作面范围内设置,COND,COND
+507b772e6bb2,沿外墙的每个防火分区,SUB,SUB
+50395746fde7,防火分区,SUB,SUB
+d2b4c3487f64,净高度,PROP,PROP
+a9112ea3bbd8,净宽度,PROP,PROP
+acb41b43b5d2,1.0m,VAL,VAL
+37f6e5e096a4,消防救援口的净高度和净宽度均不小于1.0m,TARGET,TARGET
+fdc6827452a0,消防救援口的净高度和净宽度均不应小于1.0m,TARGET,TARGET
+0904e867954e,当利用门时，净宽度不应小于0.8m,TARGET,TARGET
+befc9b057f92,当利用门时,COND,COND
+49bfef222d9d,消防救援口的净宽度不应小于0.8m,TARGET,TARGET
+93f2210a911c,0.8m,VAL,VAL
+baa691b79924,消防救援口的净宽度不小于0.8m,TARGET,TARGET
+d7db65ef06fd,建筑高度大于33m的住宅建筑,COND,COND
+a0bdca7e3138,应设置消防电梯，且每个防火分区可供使用的消防电梯不应少于1部,TARGET,TARGET
+fed170358137,消防电梯,SUB,SUB
+099195366005,设置,PROP,PROP
+036064b4c5c8,应,CONS,CONS
+898596bb17db,可供使用的数量,PROP,PROP
+8c5e878483da,1部,VAL,VAL
+cd2369b1bd51,每个防火分区,COND,COND
+6905e0e44a1a,可供使用的消防电梯不应少于1部,TARGET,TARGET
+6605e412a9ee,老年人照料设施,SUB,SUB
+b4e2f253b0cd,层数,PROP,PROP
+67cd080a47c7,5层及以上,VAL,VAL
+bcedbf2a4d23,建筑面积,PROP,PROP
+ec738ea8b4c2,大于3000m²,VAL,VAL
+b26c9519b78f,大于,COMP,COMP
+12db34602e75,设置位置,PROP,PROP
+79b297505352,设置在其他建筑内第五层及以上楼层,VAL,VAL
+53286e3a7416,老年人照料设施设置消防电梯,TARGET,TARGET
+7a7a637da42e,消防电梯设置,PROP,PROP
+785a26955de7,设置,VAL,VAL
+ca8d3428a32a,可供使用的消防电梯数量,PROP,PROP
+5905a9656dd6,不应少于1部,VAL,VAL
+a32e6dee79c1,每个防火分区可供使用的消防电梯少于1部,TARGET,TARGET
+af0283a64ead,2.2.6-2,REF,REF
+9f108ae720e2,5层及以上且建筑面积大于3000m²（包括设置在其他建筑内第五层及以上楼层）,COND,COND
+bc873491b325,一类高层公共建筑,SUB,SUB
+ff64306e9caa,高层公共建筑,SUB,SUB
+0d86bbc3e009,建筑高度大于32m的二类高层公共建筑,SUB,SUB
+0a0e6c7b9e61,设置消防电梯,TARGET,TARGET
+6e3de3537cee,一类高层公共建筑，建筑高度大于32m的二类高层公共建筑,COND,COND
+7e872895b95d,每个防火分区可供使用的消防电梯不应少于1部,TARGET,TARGET
+8ab40a4aadc2,设置消防电梯,COND,COND
+28992a6e3be8,建筑高度大于32m的丙类高层厂房,SUB,SUB
+d9c9ab3a739f,消防电梯,PROP,PROP
+cc53d87971fc,应,COMP,COMP
+f213e5cc03aa,建筑高度大于32m的丙类高层厂房设置消防电梯,TARGET,TARGET
+21b006b3ccc5,建筑高度大于32m的丙类高层厂房,COND,COND
+0c31baceb732,每个防火分区,SUB,SUB
+50132f8f96be,可供使用的消防电梯,PROP,PROP
+171016aece56,logLink,LOG,LOG
+b8a6f9a9c7cc,且,LOG,LOG
+98478f8843f3,建筑高度大于32m的封闭或半封闭汽车库,SUB,SUB
+3b8a98db8408,应设置,COMP,COMP
+9a36d36e44f5,建筑高度大于32m的封闭或半封闭汽车库设置消防电梯,TARGET,TARGET
+f36b3ffd1756,建筑高度大于32m,COND,COND
+d5422dbad7d3,封闭或半封闭汽车库,COND,COND
+e3435598937f,封闭,SUB,SUB
+719716dbc028,半封闭,SUB,SUB
+c44223f5bcc5,每个防火分区可供使用的消防电梯,PROP,PROP
+aacee0394301,除轨道交通工程外，埋深大于10m且总建筑面积大于3000m²的地下或半地下建筑（室）,COND,COND
+a9ad0ee4c210,每个防火分区可供使用的消防电梯,SUB,SUB
+68d51e816700,少于,COMP,COMP
+18280b25f749,埋深,PROP,PROP
+a2fd5b57904f,10m,VAL,VAL
+69a66c2e6045,总建筑面积,PROP,PROP
+ecafa719312b,3000m²,VAL,VAL
+3ca633f15ec1,埋深大于10m,COND,COND
+469a6f126a93,总建筑面积大于3000m²,COND,COND
+2b1ccf61722e,地下或半地下建筑（室）,SUB,SUB
+951c67910897,埋深大于15m的地铁车站公共区,SUB,SUB
+d80b45dc935e,设置消防专用通道,PROP,PROP
+10966723a43f,埋深大于15m的地铁车站公共区设置消防专用通道,TARGET,TARGET
+a5c4601324c5,埋深大于15m,COND,COND
+f2c457b0d080,15m,VAL,VAL
+899e793c7d1c,消防电梯的前室,SUB,SUB
+5050fb41d5f2,使用面积,PROP,PROP
+d5bacd9b6958,6.0m²,VAL,VAL
+2e813d38e406,消防电梯的前室的使用面积不小于6.0m²,TARGET,TARGET
+bc71b4986139,短边,PROP,PROP
+1b3c5fc8e4df,不应小于,COMP,COMP
+2ab13d644ff0,2.4m,VAL,VAL
+b48b11132299,消防电梯的前室的短边不应小于2.4m,TARGET,TARGET
+750424b4aa44,消防电梯的井底,SUB,SUB
+33da71edaec1,排水设施,PROP,PROP
+4c4082d83a29,应设置,VAL,VAL
+e04d739d5af6,排水井的容量,PROP,PROP
+ea2ee4711aaa,2m,VAL,VAL
+6795c9957354,消防电梯的井底设置排水设施,TARGET,TARGET
+611752088963,排水井的容量不小于2m,TARGET,TARGET
+114c010dfcd2,建筑高度大于250m的工业与民用建筑,SUB,SUB
+67f77a6d0bc3,建筑高度,PROP,PROP
+337a746d5d72,250m,VAL,VAL
+ac5fdb8d9005,应在屋顶设置直升机停机坪,CONS,CONS
+e5c9a968cf0b,建筑高度大于250m的工业与民用建筑在屋顶设置直升机停机坪,TARGET,TARGET
+c43cd971e4bc,屋顶,SUB,SUB
+fae67216c072,直升机停机坪,VAL,VAL
+96598a1fb9fe,建筑高度大于250m的工业与民用建筑,COND,COND
+b3df356823d5,停机坪,SUB,SUB
+7d790226a941,与屋面上突出物的最小水平距离,PROP,PROP
+281f7529c1e9,5m,VAL,VAL
+7305736c4f39,停机坪与屋面上突出物的最小水平距离不小于5m,TARGET,TARGET
+77f6e34c9d8e,建筑,SUB,SUB
+9a3497941889,通向停机坪的出口,PROP,PROP
+6784d1e728a6,建筑通向停机坪的出口不应少于2个,TARGET,TARGET
+3c28729ae002,甲、乙类物品运输车的汽车库、修车库、停车场,SUB,SUB
+fa41faeef0fb,防火间距,PROP,PROP
+c067b4829ba3,甲、乙类物品运输车的汽车库、修车库、停车场与人员密集场所的防火间距不小于50m,TARGET,TARGET
+9e411e37d9e4,甲、乙类物品运输车的汽车库、修车库、停车场与人员密集场所的防火间距不应小于50m,RuleClause,RuleClause
+e84e432603a8,甲、乙类物品运输车的汽车库、修车库、停车场与人员密集场所,COND,COND
+d525700fec4a,甲、乙类物品运输车的汽车库,SUB,SUB
+4e75c59306b3,修车库,SUB,SUB
+f9c00aaabff6,停车场,SUB,SUB
+06f472afad9a,25m,VAL,VAL
+6117fff3376d,甲、乙类物品运输车的汽车库、修车库、停车场与其他民用建筑的防火间距不小于25m,TARGET,TARGET
+4c93c9020ce1,甲、乙类物品运输车的汽车库、修车库、停车场与其他民用建筑,COND,COND
+f4db383db209,其他民用建筑,SUB,SUB
+2e99fd5e97a2,甲类物品运输车的汽车库、修车库、停车场,SUB,SUB
+d3a2e94abc7a,30m,VAL,VAL
+8681f4d45308,甲类物品运输车的汽车库、修车库、停车场与明火或散发火花地点的防火间距不小于30m,TARGET,TARGET
+bdbacf9422d6,3.1.3-3甲类物品运输车的汽车库、修车库、停车场与明火或散发火花地点的防火间距不应小于30m,RuleClause,RuleClause
+6636a2148bb3,甲类物品运输车的汽车库、修车库、停车场与明火或散发火花地点,COND,COND
+bdc90adc4d09,甲类厂房,SUB,SUB
+608985465fd0,人员密集场所,SUB,SUB
+1e2ac5d2c297,甲类厂房与人员密集场所,TARGET,TARGET
+75ef3837a5ef,防火间距不小于50m,TARGET,TARGET
+c97ed9da210e,甲类厂房与明火或散发火花地点的防火间距不小于30m,TARGET,TARGET
+a657650c551d,3.2.1-2甲类厂房与明火或散发火花地点的防火间距不应小于30m,RuleClause,RuleClause
+4e3d62b3fb5c,无,COND,COND
+3128088c7192,明火或散发火花地点,SUB,SUB
+c9b07a363af1,甲类仓库,SUB,SUB
+ed3e80f0cc5c,甲类仓库与高层民用建筑和设置人员密集场所的民用建筑的防火间距不应小于50m,TARGET,TARGET
+6540afda8129,高层民用建筑,SUB,SUB
+c09d97c3875a,设置人员密集场所的民用建筑,SUB,SUB
+28c14a88f72b,20m,VAL,VAL
+0a40e564d9c1,甲类仓库之间的防火间距不应小于20m,TARGET,TARGET
+c6b3194e1d84,乙类仓库,SUB,SUB
+527202a4e8ad,乙类仓库与高层民用建筑和设置人员密集场所的其他民用建筑的防火间距不应小于50m,TARGET,TARGET
+b94f3801c5aa,乙类仓库与高层民用建筑和设置人员密集场所的其他民用建筑,COND,COND
+52fe86ba5a16,设置人员密集场所的其他民用建筑,SUB,SUB
+239c1440d7ec,飞机库,SUB,SUB
+9c700a98544c,飞机库与甲类仓库的防火间距不小于20m,TARGET,TARGET
+31d0f8c909cb,建筑高度大于100m的民用建筑,SUB,SUB
+d5442753430e,13m,VAL,VAL
+c54a8f203e7b,建筑高度大于100m的民用建筑与高层民用建筑的防火间距不小于13m,TARGET,TARGET
+01b07b9e191f,建筑高度大于100m的民用建筑与高层民用建筑,COND,COND
+eaee0205689b,一、二级耐火等级单、多层民用建筑,SUB,SUB
+2dd0257044fb,9m,VAL,VAL
+e769a9555cfa,防火间距小于9m,TARGET,TARGET
+f22c775557f3,建筑高度大于100m的民用建筑与一、二级耐火等级单、多层民用建筑的防火间距不应小于9m,RuleClause,RuleClause
+f99a015693f4,建筑高度大于100m的民用建筑与一、二级耐火等级单、多层民用建筑相邻,COND,COND
+c22f5915e3d4,三级耐火等级单、多层民用建筑,SUB,SUB
+94efb9557cd9,11m,VAL,VAL
+cde741646b85,防火间距不应小于11m,TARGET,TARGET
+a821b6a2e2eb,建筑高度大于100m的民用建筑与三级耐火等级单、多层民用建筑的防火间距不应小于11m,RuleClause,RuleClause
+91b562f0ad3b,建筑高度大于100m的民用建筑与三级耐火等级单、多层民用建筑,COND,COND
+f0403f7e3407,四级耐火等级单、多层民用建筑和木结构民用建筑,SUB,SUB
+44284e6e0598,14m,VAL,VAL
+9723e025f247,建筑高度大于100m的民用建筑与四级耐火等级单、多层民用建筑和木结构民用建筑的防火间距不小于14m,TARGET,TARGET
+90d411b61902,四级耐火等级单、多层民用建筑,SUB,SUB
+abaec6341f9e,木结构民用建筑,SUB,SUB
+70fcb3223e3a,高层厂房,SUB,SUB
+3931cdf17a6b,厂房,SUB,SUB
+3463c0e59dd9,占地面积大于3000m²的单、多层甲、乙、丙类厂房,COND,COND
+7645fa58e075,下列建筑应至少沿建筑的两条长边设置消防车道,TARGET,TARGET
+512c2ebdb0a5,下列建筑,SUB,SUB
+04908ee7cd3c,设置消防车道,PROP,PROP
+2f519b57f89e,至少沿建筑的两条长边,COMP,COMP
+4295252dceb9,下列建筑至少沿建筑的两条长边设置消防车道,TARGET,TARGET
+80caccd301d5,OR,LOG,LOG
+ca2d3d58bdd7,占地面积大于1500m²的乙、丙类仓库,SUB,SUB
+8b8b6ee4b1f1,占地面积,PROP,PROP
+ab2c8b4e3818,1500m²,VAL,VAL
+33e202a14693,至少沿建筑的两条长边设置消防车道,TARGET,TARGET
+b03e34d5ae84,占地面积大于1500m²,COND,COND
+f25386da8f8a,丙类仓库,SUB,SUB
+449dd1f8fb12,消防车道,SUB,SUB
+664d317835d3,建筑的两条长边,SUB,SUB
+97db224b7327,占地面积大于3000m²的其他单、多层公共建筑,SUB,SUB
+a6670e46770f,消防车道设置要求,PROP,PROP
+97defaf05b42,至少沿建筑的两条长边设置,COMP,COMP
+c4e9732f0056,占地面积大于3000m²的其他单、多层公共建筑至少沿建筑的两条长边设置消防车道,TARGET,TARGET
+334ae0264ab8,占地面积大于3000m²,COND,COND
+e98edad86136,其他单、多层公共建筑,SUB,SUB
+bb8213fbc6d2,公共建筑,SUB,SUB
+11c8c929cc95,单层公共建筑,SUB,SUB
+076dc7c1d38b,多层公共建筑,SUB,SUB
+92b9bcd64ee9,长度大于40m的尽头式消防车道,SUB,SUB
+3f9a7fd2218b,长度,PROP,PROP
+21baa3c6143c,40m,VAL,VAL
+37794224f2d0,长度大于40m的尽头式消防车道设置满足消防车回转要求的场地或道路,TARGET,TARGET
+fa918b02c03d,场地或道路,SUB,SUB
+aa3ae4a0657a,满足消防车回转要求,PROP,PROP
+c7b18612a0bf,场地,SUB,SUB
+4df39d25a9ac,道路,SUB,SUB
+3a9f0d06a662,场地与建筑之间,SUB,SUB
+e47eef662049,裙房,SUB,SUB
+dbfa40d5c600,障碍物,SUB,SUB
+9f5695a73908,架空高压电线,SUB,SUB
+9a0b80d032b5,进深,PROP,PROP
+08f47a3489e6,4m,VAL,VAL
+878becb8794f,妨碍消防车操作,PROP,PROP
+3ec53b58c381,影响消防车作业,PROP,PROP
+9ea9e1a3fa01,场地与建筑之间有进深大于4m的裙房、妨碍消防车操作的障碍物或影响消防车作业的架空高压电线,TARGET,TARGET
+f22afa819354,3.4.7-1,REF,REF
+2fe4ba086b3b,场地与建筑之间,COND,COND
+6b5736a2f28d,常（负）压燃气锅炉房,SUB,SUB
+0ebb7b8af239,最小水平距离,PROP,PROP
+6c94b33a814e,6m,VAL,VAL
+495ea4aad263,常（负）压燃气锅炉房与通向屋面的安全出口的最小水平距离不小于6m,TARGET,TARGET
+c8c57eba7746,位于屋顶,COND,COND
+51f52b4817c3,通向屋面的安全出口,SUB,SUB
+ae314119c112,住宅与商业设施合建的建筑,SUB,SUB
+4070bed82a42,不应大于,COMP,COMP
+ed8fcd156a8d,2层,VAL,VAL
+cb34bcc74eaf,300m²,VAL,VAL
+081c258b5f34,每个独立单元的层数不应大于2层，且2层的总建筑面积不应大于300m²,TARGET,TARGET
+5970bec0227a,住宅与商业设施合建的建筑按照住宅建筑的防火要求建造的,COND,COND
+4bfe456d183b,每个独立单元的层数不应大于2层,TARGET,TARGET
+b227df2f074a,2层的总建筑面积不应大于300m²,TARGET,TARGET
+9e59e9071785,每个独立单元中建筑面积大于200 m²的任一楼层均应设置至少2个疏散出口,TARGET,TARGET
+8d24f34d71f2,每个独立单元中建筑面积大于200 m²的任一楼层,SUB,SUB
+d1dc0ac9b176,200 m²,VAL,VAL
+aa0f756db86e,每个独立单元中建筑面积大于200 m²的任一楼层设置至少2个疏散出口,TARGET,TARGET
+5c63f5bdc6cd,疏散出口数量,PROP,PROP
+59e13e1d70b3,至少,COMP,COMP
+1f82acc19344,布置位置,PROP,PROP
+be4ce2534a78,不应,COMP,COMP
+cf58651d3a58,楼地面设计标高大于54m的楼层上,VAL,VAL
+919dabcd73fc,老年人照料设施布置在楼地面设计标高大于54m的楼层上,TARGET,TARGET
+c00381ce911e,对于一、二级耐火等级建筑,COND,COND
+59a2de53760b,老年人照料设施不应布置在楼地面设计标高大于54m的楼层上,TARGET,TARGET
+c7b5ff67f13c,老年人公共活动用房,SUB,SUB
+7fdd567af9d9,康复与医疗用房,SUB,SUB
+7cf1ff2bd2e3,老年人公共活动用房、康复与医疗用房,SUB,SUB
+6f901945eef2,200m²,VAL,VAL
+ed634c897dc5,老年人公共活动用房、康复与医疗用房的建筑面积不应大于200m²,TARGET,TARGET
+3649f5123515,当布置在半地下或地下一层、地上四层及以上楼层时,COND,COND
+9480c0aa5826,每个房间,SUB,SUB
+e1bececcf650,歌舞娱乐放映游艺场所,SUB,SUB
+a3d8ee75851d,不大于,COMP,COMP
+ece7fdb057b9,地下一层及以上且埋深不大于10m的楼层,VAL,VAL
+9f8d90d2754e,歌舞娱乐放映游艺场所的布置位置不大于地下一层及以上且埋深不大于10m的楼层,TARGET,TARGET
+23d323ce63e7,4.3.7-1,REF,REF
+6a288e2909e2,本规范条文,REF,REF
+00e168c2a3db,每个房间的建筑面积,PROP,PROP
+675b8cae72a7,歌舞娱乐放映游艺场所每个房间的建筑面积不应大于200m²,TARGET,TARGET
+a6b82fe5a5a0,歌舞娱乐放映游艺场所当布置在地下一层或地上四层及以上楼层时，每个房间的建筑面积不应大于200m²,RuleClause,RuleClause
+a2d8bd444995,当布置在地下一层或地上四层及以上楼层时,COND,COND
+898dde83a3b8,地下一层,SUB,SUB
+99096f0aa2df,地上四层及以上楼层,SUB,SUB
+a51bcb0d2ce9,一、二级耐火等级建筑内的商店营业厅防火分区,SUB,SUB
+ec1cdbf187f8,面积,PROP,PROP
+72fa63fa616b,4000m²,VAL,VAL
+cee4c56c64d6,一、二级耐火等级建筑内的商店营业厅防火分区设置在高层建筑内时，面积不应大于4000m²,TARGET,TARGET
+0977035eb03b,设置在高层建筑内时,COND,COND
+1185de9a9b30,高层建筑,SUB,SUB
+6dc4ff3f891b,一、二级耐火等级建筑内的商店营业厅防火分区面积不应大于10000m²,TARGET,TARGET
+afe3bd50c7b4,设置在单层建筑内或仅设置在多层建筑的首层时,COND,COND
+9d6bb47e1405,设置在单层建筑内,COND,COND
+5d6bc34f3bd6,仅设置在多层建筑的首层时,COND,COND
+8090d7fc6b38,10000m²,VAL,VAL
+abf92f4fdb62,一、二级耐火等级建筑内的商店营业厅,SUB,SUB
+b348feeb8a07,防火分区,PROP,PROP
+8d21f92441b2,2000m²,VAL,VAL
+bcffb33ce977,防火分区不应大于2000m²,TARGET,TARGET
+60d74ecc27d8,4.3.15 -3一、二级耐火等级建筑内的商店营业厅防火分区设置在地下或半地下时，不应大于2000m²。,RuleClause,RuleClause
+b1cb1853f677,设置在地下或半地下时,COND,COND
+2faeff0774e6,高层建筑,COND,COND
+9397411ad929,防火分区不应大于1500m²,TARGET,TARGET
+b0cffc897ca9,防火分区面积不应大于1500m²,TARGET,TARGET
+390171c47df5,一、二级耐火等级的单、多层建筑,SUB,SUB
+0502a3bdded2,2500m²,VAL,VAL
+b02b3ff94afe,防火分区不应大于2500m²,TARGET,TARGET
+ca93dde697cd,对于一、二级耐火等级的单、多层建筑,COND,COND
+dca4cb27fca1,三级耐火等级的单、多层建筑,SUB,SUB
+62a6ab25c8c2,1200m²,VAL,VAL
+fa90cc105cd5,防火分区不应大于1200m²,TARGET,TARGET
+63257a87a49b,对于三级耐火等级的单、多层建筑,COND,COND
+7e10b199513a,四级耐火等级的单、多层建筑,SUB,SUB
+3288a6d0f0aa,600m²,VAL,VAL
+f9869f306357,防火分区不应大于600m²,TARGET,TARGET
+3f4a86482d14,对于四级耐火等级的单、多层建筑,COND,COND
+0147850b00bb,地下设备房,SUB,SUB
+09afab2f5f60,1000m²,VAL,VAL
+0f8753fa0432,地下设备房的防火分区不应大于1000m²,TARGET,TARGET
+e95754e051fb,对于地下设备房,COND,COND
+be7483ea5f6d,4.3.16 -3-1,TARGET,TARGET
+a5308bd95178,500m²,VAL,VAL
+17cb5e1456d0,防火分区的面积不应大于500m²,TARGET,TARGET
+fd171125a064,对于地下其他区域,COND,COND
+21f466f01256,总建筑面积大于20000m²的地下或半地下商店,SUB,SUB
+2c82c14bb766,分隔为多个建筑面积不大于20000m²的区域,PROP,PROP
+dffcd7e4f0bc,20000m²,VAL,VAL
+3d225b547e26,防火分隔措施应可靠、有效,PROP,PROP
+b052c208243d,可靠、有效,VAL,VAL
+57783023c446,分隔为多个建筑面积不大于20000m²的区域且防火分隔措施应可靠、有效,TARGET,TARGET
+25ff7ff5c50e,总建筑面积大于20000m²,COND,COND
+251b91fa2ab5,建筑高度大于100m的工业与民用建筑楼板,SUB,SUB
+41d65def402f,耐火极限,PROP,PROP
+c2c9f37548d9,不应低于,COMP,COMP
+1ca49eb1c659,2.00h,VAL,VAL
+9f12c6460773,建筑高度大于100m的工业与民用建筑楼板的耐火极限不应低于2.00h,TARGET,TARGET
+6ef48771553a,建筑高度大于100m,COND,COND
+eefb8b3bb6c1,建筑高度大于50m的高层厂房,SUB,SUB
+b0697b608515,耐火等级,PROP,PROP
+ed381916293d,一级,VAL,VAL
+7987a208b291,建筑高度大于50m的高层厂房的耐火等级为一级,TARGET,TARGET
+e5eb8c317055,5.2.1 -1,REF,REF
+e3c6c5ddbd33,建筑高度大于50m的高层厂房,COND,COND
+05adf61733ac,建筑高度大于32m的高层丙类仓库,SUB,SUB
+ebb9593d71ff,储存可燃液体的多层丙类仓库,SUB,SUB
+489884d6f4d3,每个防火分隔间建筑面积大于3000m²的其他多层丙类仓库,SUB,SUB
+303347d957fb,应为,COMP,COMP
+92a9acadf090,应为,CONS,CONS
+0711ec65e69b,建筑高度大于32m的高层丙类仓库、储存可燃液体的多层丙类仓库、每个防火分隔间建筑面积大于3000m²的其他多层丙类仓库的耐火等级应为一级,TARGET,TARGET
+3347bd223110,储存可燃液体,COND,COND
+c5193fab9118,每个防火分隔间建筑面积大于3000m²,COND,COND
+75ba91c0e500,建筑面积大于300㎡的单层甲、乙类厂房,SUB,SUB
+a0e5f40ec51b,二级,VAL,VAL
+5a34b8e07e2e,建筑面积大于300㎡的单层甲、乙类厂房的耐火等级不应低于二级,TARGET,TARGET
+e9096f04f546,建筑面积大于300㎡的单层甲、乙类厂房,COND,COND
+df92924ad857,总建筑面积大1500m²的单、多层人员密集场所,SUB,SUB
+68dc93295d18,耐火等级不应低于二级,TARGET,TARGET
+124c3f0e3da7,总建筑面积大1500m²的单、多层人员密集场所的耐火等级不应低于二级,RuleClause,RuleClause
+1695f9a58116,总建筑面积大1500m²的单、多层人员密集场所,COND,COND
+79c4bb9368aa,单、多层人员密集场所,SUB,SUB
+9304badf3d5b,建筑高度大于100m的建筑的门,SUB,SUB
+61cd70c82227,防火等级,PROP,PROP
+b766689fc429,甲级,VAL,VAL
+62d737085f39,建筑高度大于100m的建筑的门防火等级应为甲级,TARGET,TARGET
+d59898ce4344,埋深大于10m的地下建筑或地下工程,COND,COND
+d99db1350171,应为甲级防火门,TARGET,TARGET
+b006b61bff41,甲级防火门,TARGET,TARGET
+1cbc97a5f42c,地下建筑,SUB,SUB
+5b1ed7bbaa2d,地下工程,SUB,SUB
+f75b570889b0,甲级防火门,SUB,SUB
+95c6d7b9c3c4,建筑高度大于100m的建筑,COND,COND
+2a4751919eb1,防火门,TARGET,TARGET
+9b19a09a3310,防火门,SUB,SUB
+73ee1fced065,疏散出口门,SUB,SUB
+063b40d1fde8,室外疏散楼梯,SUB,SUB
+815a6d54680f,0.80m,VAL,VAL
+71f9b6cc5d98,疏散出口门和室外疏散楼梯的净宽度不小于0.80m,TARGET,TARGET
+3d0534bfa6c6,住宅户门,SUB,SUB
+d7a0fb80ed0b,住宅户门的净宽度不小于0.80m,TARGET,TARGET
+dc1d616a37a1,住宅建筑中直通室外地面的住宅户门,SUB,SUB
+ec1259d641fd,住宅建筑中直通室外地面的,COND,COND
+3b59cb3e44ff,住宅建筑,SUB,SUB
+d53883859e09,高度,PROP,PROP
+2011cf56afc4,不大于18m,VAL,VAL
+632e6e308dd4,一边设置栏杆,PROP,PROP
+d2cdb89236b5,是,VAL,VAL
+f84a0d821a58,当住宅建筑高度不大于18m且一边设置栏杆时,COND,COND
+9c8638c15714,室内疏散楼梯的净宽度不应小于1.0m,TARGET,TARGET
+7f83550e0ed0,室内疏散楼梯,SUB,SUB
+21f369a47329,室内疏散楼梯的净宽度不小于1.0m,TARGET,TARGET
+11eab468ec5b,住宅建筑高度不大于18m,COND,COND
+09775a2ab3c5,一边设置栏杆,COND,COND
+3ed21073e105,其他住宅建筑室内疏散楼梯,SUB,SUB
+67d9114dc210,1.1m,VAL,VAL
+b2b61ff46f02,其他住宅建筑室内疏散楼梯的净宽度不小于1.1m,TARGET,TARGET
+c6036941a90b,疏散走道,SUB,SUB
+58b141b87079,首层疏散外门,SUB,SUB
+a20829badab7,公共建筑中的室内疏散楼梯,SUB,SUB
+eb7d6ba20465,疏散走道、首层疏散外门、公共建筑中的室内疏散楼梯的净宽度不小于1.1m,TARGET,TARGET
+fd960870b924,净宽度大于4.0m的疏散楼梯、室内疏散台阶或坡道,SUB,SUB
+76e4cafdf0ba,4.0m,VAL,VAL
+b5f02e52be63,设置扶手栏杆分隔为宽度均不大于2.0m的区段,TARGET,TARGET
+e3bb8bae3280,7.1.4-4净宽度大于4.0m的疏散楼梯、室内疏散台阶或坡道，应设置扶手栏杆分隔为宽度均不大于2.0m的区段,RuleClause,RuleClause
+f797ed764b8d,净宽度大于4.0m,COND,COND
+28ab30864085,疏散楼梯,SUB,SUB
+f1dc2ac0465b,室内疏散台阶,SUB,SUB
+028a07c68dfd,坡道,SUB,SUB
+6b63dcc1d32e,区段,SUB,SUB
+9619cc687937,宽度,PROP,PROP
+c81b072bdede,2.0m,VAL,VAL
+3a77a0acb8e7,疏散通道,SUB,SUB
+b0ca7812d573,疏散出口,SUB,SUB
+8d80d90f5c2d,2.1m,VAL,VAL
+9d3915d80040,疏散通道、疏散走道、疏散出口的净高度均不小于2.1m,TARGET,TARGET
+78291872423e,防烟楼梯间前室,SUB,SUB
+6436c7b4d598,防烟楼梯间前室的使用面积不应小于6.0 m²,TARGET,TARGET
+6385742f55b1,6.0 m²,VAL,VAL
+8d645c07c97f,公共建筑、高层厂房、高层仓库、平时使用的人民防空工程及其他地下工程,COND,COND
+3362ad224254,高层仓库,SUB,SUB
+428ab9d72faf,平时使用的人民防空工程,SUB,SUB
+24ce6371b6e5,其他地下工程,SUB,SUB
+acee38eb91b4,4.5m²,VAL,VAL
+32ca41744920,防烟楼梯间前室的使用面积不小于4.5m²,TARGET,TARGET
+4884627d2177,7.1.8-7-2防烟楼梯间前室的使用面积，住宅建筑，不应小于4.5m²。,RuleClause,RuleClause
+4eb2aa869249,住宅建筑,COND,COND
+ca20c4d6180e,与消防电梯前室合用的前室,SUB,SUB
+167c7f2f8a5d,10.0m²,VAL,VAL
+5d2a3ad9e23c,与消防电梯前室合用的前室的使用面积不小于10.0m²,TARGET,TARGET
+c57c41b68762,7.1.8-7-3与消防电梯前室合用的前室的使用面积，公共建筑、高层厂房、高层仓库、平时使用的人民防空工程及其他地下工程，不应小于10.0m²,RuleClause,RuleClause
+f051ccebdf9d,公共建筑,COND,COND
+d20ae8fef8c7,高层厂房,COND,COND
+e849e252fd1c,高层仓库,COND,COND
+452513c747d6,平时使用的人民防空工程,COND,COND
+518f3322ab0f,其他地下工程,COND,COND
+168acb14b478,使用面积不应小于6.0m²,TARGET,TARGET
+d6c8c4817c8e,与消防电梯前室合用的前室的使用面积不应小于6.0m²,TARGET,TARGET
+4385b16898b7,疏散楼梯间及其前室上的开口,SUB,SUB
+073fcd53e4d3,与建筑外墙上的其他相邻开口最近边缘之间的水平距离,PROP,PROP
+f8fdc7c36e4a,疏散楼梯间及其前室上的开口与建筑外墙上的其他相邻开口最近边缘之间的水平距离不小于1.0m,TARGET,TARGET
+c5f7c826b1ac,埋深不大于10m或层数不大于2层,COND,COND
+4070eb0d21c2,疏散楼梯间应为封闭楼梯间,TARGET,TARGET
+67403029e7e2,疏散楼梯间,SUB,SUB
+63508a82e9e3,类型,PROP,PROP
+61202e0a4e97,封闭楼梯间,VAL,VAL
+2e3d59956ea3,疏散楼梯间的类型应为封闭楼梯间,TARGET,TARGET
+cbd2d377e881,埋深不大于10m,COND,COND
+71b565289d4e,层数不大于2层,COND,COND
+ce2219f25651,防烟楼梯间,VAL,VAL
+1035ad053c55,疏散楼梯间应为防烟楼梯间,TARGET,TARGET
+a607b80ac7e6,当埋深大于10m或层数不小于3层时,COND,COND
+cdee6e08aaa3,3层,VAL,VAL
+6a4df5f01cfa,埋深大于10m,TARGET,TARGET
+212bd5a86910,层数不小于3层,TARGET,TARGET
+6288ac609350,栏杆扶手高度,PROP,PROP
+16fc08d141c6,1.10m,VAL,VAL
+f049c64c3dfe,室外疏散楼梯的栏杆扶手高度不小于1.10m,TARGET,TARGET
+f62acc4d3a83,室外疏散楼梯的栏杆扶手,SUB,SUB
+043b320e2cab,倾斜角度,PROP,PROP
+f2784804f550,室外疏散楼梯的栏杆扶手的倾斜角度不应大于45°,TARGET,TARGET
+2d41c8652072,45°,VAL,VAL
+a5a947e6477f,楼梯周围2.0m内的墙面,SUB,SUB
+4c5ef7a68f5f,开口设置,PROP,PROP
+b8d3d4d679f2,楼梯周围2.0m内的墙面上设置其他开口,TARGET,TARGET
+e6829f871e84,除疏散门外,COND,COND
+dec688da5e4d,楼梯周围2.0m内的墙面上不应设置其他开口,TARGET,TARGET
+65309a3dfbfa,疏散门,SUB,SUB
+12ac6643566c,正对梯段,PROP,PROP
+b80ee2e4ffd9,疏散门正对梯段,TARGET,TARGET
+d1d39a3cd84b,疏散门不应正对梯段,TARGET,TARGET
+e0a2a3157489,建筑高度大于100m的工业与民用建筑,SUB,SUB
+92f7cb3af769,应设置避难层,PROP,PROP
+c31dacbc59a3,建筑高度大于100m的工业与民用建筑设置避难层,TARGET,TARGET
+deb65287ff56,建筑高度大于100m的工业与民用建筑应设置避难层,TARGET,TARGET
+f17973690083,第一个避难层的楼面至消防车登高操作场地地面的高度,PROP,PROP
+c12508e87adf,不应大于50m,VAL,VAL
+3788b17455da,第一个避难层的楼面至消防车登高操作场地地面的高度不应大于50m,TARGET,TARGET
+a6bdcf0298fe,第一个避难层的楼面至消防车登高操作场地地面的高度不应大于50m,PROP,PROP
+d383e4ed01b0,建筑高度大于32的高层汽车库,COND,COND
+80953e3605da,汽车库或修车库的室内疏散楼梯应为防烟楼梯间,TARGET,TARGET
+802b73a17af1,汽车库,SUB,SUB
+c6aff65f6159,室内疏散楼梯为防烟楼梯间,TARGET,TARGET
+91c26fc71c69,防烟楼梯间,SUB,SUB
+fe7e6ea74358,建筑高度不大于32m的汽车库,COND,COND
+adad6028c3b6,汽车库或修车库的室内疏散楼梯应为封闭楼梯间,TARGET,TARGET
+1aca169ba343,室内疏散楼梯的类型为封闭楼梯间,TARGET,TARGET
+b92e8855d396,单层汽车库,SUB,SUB
+1f678e92492d,位于建筑首层的汽车库,SUB,SUB
+7632c0a0803c,任一点至最近人员安全出口的疏散距离,PROP,PROP
+92b5adc453cb,60m,VAL,VAL
+7ea1275c9181,汽车库内任一点至最近人员安全出口的疏散距离不应大于60m,TARGET,TARGET
+1a89c0a7b144,单层汽车库、位于建筑首层的汽车库，无论汽车库是否设置自动灭火系统,COND,COND
+3e40671d06a7,汽车库内任一点至最近人员安全出口的疏散距离均不应大于60m,TARGET,TARGET
+2ccc328d5f7d,疏散距离,PROP,PROP
+a2ea2a2f5377,45m,VAL,VAL
+c86d4280be00,汽车库内任一点至最近人员安全出口的疏散距离不应大于45m,TARGET,TARGET
+f62a25be99c0,其他汽车库，未设置自动灭火系统时,COND,COND
+0c05723130ed,其他汽车库,SUB,SUB
+db88fd31096d,汽车库内任一点,SUB,SUB
+9100f5b06af4,最近人员安全出口,SUB,SUB
+92386d1f446c,汽车库内任一点至最近人员安全出口的疏散距离,PROP,PROP
+f5a3c8484afb,设置自动灭火系统时,COND,COND
+68e206bd0b6d,甲类地上生产场所,SUB,SUB
+f588d9538c90,安全出口数量,PROP,PROP
+d2606be53a8e,安全出口数量不应少于2个,TARGET,TARGET
+4db0a067a4ab,一个防火分区或楼层的建筑面积大于100m²,COND,COND
+27b87d29460c,一个防火分区或楼层的建筑面积,PROP,PROP
+cb189c9cb565,100m²,VAL,VAL
+4ef6631cb3f7,楼层,SUB,SUB
+ec66946e951e,乙类地上生产场所,SUB,SUB
+979c17445418,乙类地上生产场所的安全出口数量不应少于2个,TARGET,TARGET
+453a4149765e,一个防火分区或楼层,SUB,SUB
+940ac99cc55f,150m²,VAL,VAL
+66f8282d4046,一个防火分区或楼层的建筑面积大于150m²,COND,COND
+46109eb63628,丙类地上生产场所,SUB,SUB
+f01b0212e28d,250m²,VAL,VAL
+c4e88664862a,一个防火分区或楼层的建筑面积大于250m²,COND,COND
+fafb7557ce1a,丁、戊类地上生产场所,SUB,SUB
+3c66dcaf02a9,一个防火分区或楼层的建筑面积大于400m²,COND,COND
+7e2d221a46ad,丁、戊类地上生产场所安全出口数量不应少于2个,TARGET,TARGET
+12d2ed2d49e1,生产场所,SUB,SUB
+1caac213e0e6,400m²,VAL,VAL
+c540f6679062,丙类地下或半地下生产场所,SUB,SUB
+1c293b92ff81,一个防火分区或楼层的建筑面积大于50m²,COND,COND
+355e992a2d32,建筑面积大于50m²,TARGET,TARGET
+5d45ec61ecfc,50m²,VAL,VAL
+3e1d3c18561c,丁、戊类地下或半地下生产场所,SUB,SUB
+932d8bb5ecf1,一个防火分区或楼层的建筑面积大于200m²,COND,COND
+eb3765161f98,丁、戊类,SUB,SUB
+90d27d602909,戊类,SUB,SUB
+22fdd587885e,地下,SUB,SUB
+7862374f9359,半地下,SUB,SUB
+98d03004ec99,占地面积大于300m²的地上仓库,SUB,SUB
+49097d057004,占地面积大于300m²的地上仓库，安全出口不应少于2个,RuleClause,RuleClause
+e3a2612709ac,占地面积大于300m²的地上仓库,COND,COND
+78c1f62ab389,建筑面积大于100m²的地下或半地下仓库,SUB,SUB
+2584dbfe88f7,建筑面积大于100m²的地下或半地下仓库,COND,COND
+6da78dc79720,仓库内每个建筑面积大于100m²的房间,SUB,SUB
+c38621064435,仓库内每个建筑面积大于100m²的房间的疏散出口数量不应少于2个,TARGET,TARGET
+46e7be6e26b3,仓库内每个建筑面积大于100m²的房间,COND,COND
+0cb3350cc086,住宅单元,SUB,SUB
+ac2d23357dba,任一层建筑面积,PROP,PROP
+2a7b0d0f69d5,650m²,VAL,VAL
+f528c04590a8,每层的安全出口数量,PROP,PROP
+080b797a6152,住宅单元的每层安全出口数量不少于2个,TARGET,TARGET
+8b20cb5af726,任一层建筑面积大于650m²的住宅单元,COND,COND
+9274f343919c,建筑高度大于54m的住宅单元,SUB,SUB
+952eb057dfb8,每层的安全出口数量少于2个,TARGET,TARGET
+f18a70a38b77,建筑高度大于54m的住宅单元,COND,COND
+b9d00ab12293,每层的安全出口不应少于2个,TARGET,TARGET
+6660f05cc7d4,建筑高度不大于27m，但任一户门至最近安全出口的疏散距离大于15m的住宅单元,COND,COND
+25011bdd617c,每层的安全出口少于2个,TARGET,TARGET
+bcece374d906,每层的安全出口,SUB,SUB
+5bd92b2f5f99,27m,VAL,VAL
+8cbd9888af07,任一户门至最近安全出口的疏散距离,PROP,PROP
+ea817e9e0e8b,户门,SUB,SUB
+cf49f5bb0289,安全出口,SUB,SUB
+6d89f3cc5777,建筑高度大于27m、不大于54m，但任一户门至最近安全出口的疏散距离大于10m的住宅单元,COND,COND
+677d54d8f316,不少于,COMP,COMP
+434ad54a9d9e,每层的安全出口数量不少于2个,TARGET,TARGET
+f66e1e363b9b,建筑高度不大于21m的住宅建筑,COND,COND
+38f2c00c7abc,与电梯井相邻布置的疏散楼梯应为封闭楼梯间,TARGET,TARGET
+43fe8f70e1b7,户门的耐火完整性低于1.00h,COND,COND
+d6263af0df3f,疏散楼梯的类型应为封闭楼梯间,TARGET,TARGET
+8b4850a0e56f,电梯井,SUB,SUB
+850b557efbb3,耐火完整性,PROP,PROP
+1872083482d7,低于1.00h,VAL,VAL
+f19e4015e7af,低于,COMP,COMP
+23024c7aa919,建筑高度大于21m、不大于33m的住宅建筑,COND,COND
+a8d7ec97e2aa,疏散楼梯应为封闭楼梯间,TARGET,TARGET
+7564f6ef1a48,大于21m、不大于33m,VAL,VAL
+b0aa6aa7f390,大于21m,VAL,VAL
+82ff829c3311,不大于33m,VAL,VAL
+a58a3c9dac91,疏散楼梯应为防烟楼梯间，开向防烟楼梯间前室或合用前室的户门应为耐火性能不低于乙级的防火门,TARGET,TARGET
+bbcb58de7ae7,疏散楼梯的类型为防烟楼梯间,TARGET,TARGET
+7c1bede82800,耐火性能,PROP,PROP
+3af064e50ee2,不低于,COMP,COMP
+3cd4974c6364,乙级,VAL,VAL
+94b05f0dd2f4,户门的耐火性能不低于乙级,TARGET,TARGET
+4020d7a75c07,防烟楼梯间前室或合用前室,SUB,SUB
+4fc5df7f80b3,合用前室,SUB,SUB
+9d5e727581e9,建筑高度大于27m、不大于54m且每层仅设置1部疏散楼梯的住宅单元,SUB,SUB
+824de023c079,户门的耐火完整性,PROP,PROP
+9b8a21155a09,1.00h,VAL,VAL
+9d253cc8f738,户门的耐火完整性不应低于1.00h,TARGET,TARGET
+3a85903967b7,疏散楼梯,PROP,PROP
+a7a4ff4a53fe,屋面,SUB,SUB
+4602574e3538,疏散楼梯应通至屋面,TARGET,TARGET
+62d6f9427c67,建筑高度大于27m、不大于54m且每层仅设置1部疏散楼梯,COND,COND
+4fe49d43eec9,公共建筑内每个防火分区或一个防火分区的每个楼层,SUB,SUB
+8c4df42d73a3,公共建筑内每个防火分区或一个防火分区的每个楼层安全出口少于2个,TARGET,TARGET
+b3feb5c1d746,公共建筑内每个防火分区,SUB,SUB
+0ab111a703f9,一个防火分区的每个楼层,SUB,SUB
+3dbcd25bb7c3,儿童活动场所、老年人照料设施中的老年人活动场所,SUB,SUB
+e21f9a1c0d6c,房间位于两个安全出口之间或袋形走道两侧,COND,COND
+7acb95ef057d,50 m²,VAL,VAL
+dbeb2eb1f286,仅设置1个疏散门,TARGET,TARGET
+347b18f18749,7.4.2-1,REF,REF
+26afb42727ca,房间位于两个安全出口之间或袋形走道两侧且建筑面积不大于 50 m²,COND,COND
+6bf9644130bf,建筑面积不大于 50 m²,COND,COND
+ea3cbc297b14,医疗建筑中的治疗室和病房、教学建筑中的教学用房,SUB,SUB
+4df24b4fd7f6,疏散门数量,PROP,PROP
+f4fe430f74c5,1个,VAL,VAL
+bc0bfe318db1,仅设置,COMP,COMP
+e145415462aa,医疗建筑中的治疗室和病房、教学建筑中的教学用房仅设置1个疏散门,TARGET,TARGET
+eb15520673a4,房间位于两个安全出口之间或袋形走道两侧且建筑面积不大于75 m²,COND,COND
+77a0ccc0cc2f,房间,SUB,SUB
+36ddf16dc3dd,两个安全出口之间,SUB,SUB
+6813b4c61867,袋形走道两侧,SUB,SUB
+d20ad458e3bf,75 m²,VAL,VAL
+f81e798a238a,医疗建筑中的治疗室和病房,SUB,SUB
+5e1d72c1b5e9,教学建筑中的教学用房,SUB,SUB
+6d61a4dfeb08,其他用途的场所,SUB,SUB
+a8a5f9d6af30,120 m²,VAL,VAL
+a52aad7f3b3d,"对于其他用途的场所,房间位于两个安全出口之间或袋形走道两侧且建筑面积不大于 120 m²，仅设置1个疏散门。",RuleClause,RuleClause
+8b567acfa22f,建筑面积不大于 120 m²,COND,COND
+ff19d4beb303,两个安全出口之间或袋形走道两侧,SUB,SUB
+534191908281,走道尽端,SUB,SUB
+af80c972662d,不大于50 m²,VAL,VAL
+40d8b65528a8,房间位于走道尽端且建筑面积不大于50 m²时，仅设置1个疏散门,TARGET,TARGET
+aaa7d6013697,对于其他用途的场所，房间位于走道尽端且建筑面积不大于50 m²，仅设置1个疏散门,RuleClause,RuleClause
+bfcfe48ab12f,对于其他用途的场所,COND,COND
+555edbc0e6ac,房间位于走道尽端,COND,COND
+9b39cf6ec48f,建筑面积不大于50 m²,COND,COND
+9b7d21ac2b12,不大于200 m²,VAL,VAL
+5380707be0a0,房间内任一点至疏散门的直线距离,PROP,PROP
+3c92faed345f,不大于15m,VAL,VAL
+2b696a7b4bad,疏散门的净宽度,PROP,PROP
+e24a639781bb,不小于1.40m,VAL,VAL
+9bdb9300c417,仅设置1个疏散门,CONS,CONS
+ed40da8d8ad1,房间位于走道尽端且建筑面积不大于200 m²、房间内任一点至疏散门的直线距离不大于15m、疏散门的净宽度不小于1.40m,TARGET,TARGET
+26424ce744fd,房间位于走道尽端,SUB,SUB
+8913e5ebba33,建筑面积不大于200 m²,SUB,SUB
+0d3157bd43e8,房间内任一点至疏散门的直线距离不大于15m,SUB,SUB
+d0bee588b16f,疏散门的净宽度不小于1.40m,SUB,SUB
+920a1963f9a2,建筑高度大于 32m 的二类高层公共建筑,COND,COND
+2e4252201e44,室内疏散楼梯应为防烟楼梯间,TARGET,TARGET
+d1e6a53bfd32,室内疏散楼梯的类型应为防烟楼梯间,TARGET,TARGET
+f702ed0a4a76,建筑高度不大于 32m 的二类高层公共建筑与敞开式外廊不直接连通的室内疏散楼梯,SUB,SUB
+16b0bdf157bb,建筑高度不大于 32m 的二类高层公共建筑与敞开式外廊不直接连通的室内疏散楼梯的类型应为封闭楼梯间,TARGET,TARGET
+4443f74dec0e,建筑高度不大于 32m 的二类高层公共建筑与敞开式外廊不直接连通的室内疏散楼梯均应为封闭楼梯间,RuleClause,RuleClause
+4bb28b68fd42,建筑高度不大于 32m 的二类高层公共建筑与敞开式外廊不直接连通的室内疏散楼梯,COND,COND
+60961741b7fc,楼地面距室外设计地面高度大于24m的洁净手术部及重症监护区,SUB,SUB
+3edaa11aabe9,每个防火分区,PROP,PROP
+588740030457,1间避难间,VAL,VAL
+efdff7e7f8f5,每个防火分区至少设置1间避难间,TARGET,TARGET
+368801698ce0,楼地面距室外设计地面高度大于24m,COND,COND
+6338c8f48c8c,洁净手术部,SUB,SUB
+3c7f179acac5,重症监护区,SUB,SUB
+ae2820c243f8,每间避难间,SUB,SUB
+1bbc2f1b4868,服务的护理单元数量,PROP,PROP
+a7c59b93e37b,每间避难间服务的护理单元不应大于2个,TARGET,TARGET
+35d640f596ed,每个护理单元的避难区,SUB,SUB
+87cbd84fc031,净面积,PROP,PROP
+13657625400d,25.0 m²,VAL,VAL
+04231687cc5a,每个护理单元的避难区净面积不应小于 25.0 m²,TARGET,TARGET
+0372a480ca7d,水平净距,PROP,PROP
+c4c39be8682a,安全出口的水平净距不小于20m,TARGET,TARGET
+cd932066c24a,位于站厅公共区同方向相邻两个安全出口之间的水平净距不应小于20m,RuleClause,RuleClause
+e1c59e096b35,位于站厅公共区同方向相邻两个安全出口之间,COND,COND
+ac95c8f10cbd,站厅公共区,SUB,SUB
+9af878aa8323,同方向,COND,COND
+7ac5de9b1aee,相邻,COND,COND
+e8c9831ec584,建筑占地面积大于 300 m²的厂房、仓库和民用建筑,SUB,SUB
+d3bf7bba4189,300 m²,VAL,VAL
+013853d1816d,建筑占地面积大于 300 m²的厂房、仓库和民用建筑设置室外消火栓系统,TARGET,TARGET
+a0bdcd1694e3,仓库,SUB,SUB
+fe7d2da623c3,民用建筑,SUB,SUB
+9b2222542797,室外消火栓系统,SUB,SUB
+847f4ce284a2,建筑占地面积大于 300 m²,COND,COND
+b85836d86604,建筑占地面积大于 300 m²的甲、乙、丙类厂房,SUB,SUB
+b571f79a8e3f,室内消火栓系统,PROP,PROP
+e4337f1e4855,建筑占地面积大于 300 m²的甲、乙、丙类厂房设置室内消火栓系统,TARGET,TARGET
+2b07453f2a59,乙类厂房,SUB,SUB
+159e6d6620d6,丙类厂房,SUB,SUB
+d18fd7b43d89,建筑占地面积大于 300 m²的甲、乙、丙类仓库,SUB,SUB
+f4b9b32a1304,建筑占地面积,PROP,PROP
+b3a126de505b,建筑占地面积大于 300 m²的甲、乙、丙类仓库设置室内消火栓系统,TARGET,TARGET
+cdd9c65e9c15,8.1.7-2,REF,REF
+c1c31b217762,建筑占地面积大于 300 m²的甲、乙、丙类仓库,COND,COND
+7564d980f54e,建筑高度大于21m的住宅建筑,SUB,SUB
+800c23aa4481,设置室内消火栓系统,TARGET,TARGET
+16692f74e16d,高层公共建筑和建筑高度大于21m的住宅建筑设置室内消火栓系统,TARGET,TARGET
+70b62e9d5c51,室内消火栓系统,SUB,SUB
+f9f75cf760c9,建筑高度大于15m 或建筑体积大于10000 m²的办公建筑、教学建筑及其他单、多层民用建筑,COND,COND
+cf12fc1fc561,应设置室内消火栓系统,TARGET,TARGET
+bbe94f4ec4cb,建筑体积,PROP,PROP
+049532a4d0e2,10000 m²,VAL,VAL
+a4a3288128ff,办公建筑,SUB,SUB
+60b8e0a8a9f4,教学建筑,SUB,SUB
+42b5f9f68625,其他单、多层民用建筑,SUB,SUB
+3ed585cf446f,建筑面积大于300 m²的汽车库和修车库,SUB,SUB
+51aee2041347,大于300 m²,VAL,VAL
+544d3d29786c,建筑面积大于300 m²的汽车库和修车库设置室内消火栓系统,TARGET,TARGET
+1415d05533ba,建筑面积大于300 m²的汽车库和修车库应设置室内消火栓系统,RuleClause,RuleClause
+56c62191b264,建筑面积大于300 m²,COND,COND
+cbb201dfeb19,建筑面积大于 300 m²且平时使用的人民防空工程,SUB,SUB
+46d67a7f5ad4,大于 300 m²,VAL,VAL
+4e92b3b3400f,建筑面积大于 300 m²且平时使用的人民防空工程设置室内消火栓系统,TARGET,TARGET
+edf5097ad806,建筑面积大于 300 m²且平时使用的人民防空工程应设置室内消火栓系统,RuleClause,RuleClause
+a3e536f8e6ea,建筑面积大于 300 m²且平时使用,COND,COND
+546f2f711084,建筑面积大于 300 m²,COND,COND
+7df0e25d19f1,平时使用,COND,COND
+8e1bda9cfe79,地铁工程中的地下区间,SUB,SUB
+5c376bd01192,室内消火栓系统设置,PROP,PROP
+2818b937f77f,地铁工程中的控制中心,SUB,SUB
+249e6b09fe27,地铁工程中的车站,SUB,SUB
+4f48790f7e16,长度大于 30m 的人行通道,SUB,SUB
+47e7eab5de2f,车辆基地内建筑面积大于 300 m²的建筑,SUB,SUB
+41bac5d65c8b,地铁工程中的地下区间、控制中心、车站及长度大于 30m 的人行通道，车辆基地内建筑面积大于 300 m²的建筑设置室内消火栓系统,TARGET,TARGET
+7842a8fe776f,长度大于 30m 的人行通道,COND,COND
+e51508171309,地铁工程中的地下区间、控制中心、车站及长度大于 30m 的人行通道，车辆基地内建筑面积大于 300 m²的建筑应设置室内消火栓系统,TARGET,TARGET
+74e4f5be5f6f,车辆基地内建筑面积大于 300 m²的建筑,COND,COND
+aca5ed418e21,地上占地面积大于 1500 m²或总建筑面积大于 3000 m²的单、多层制鞋、制衣、玩具及电子等类似用途的厂房,SUB,SUB
+e35484016930,自动灭火系统,PROP,PROP
+0d6408ed4406,地上占地面积大于 1500 m²或总建筑面积大于 3000 m²的单、多层制鞋、制衣、玩具及电子等类似用途的厂房设置自动灭火系统,TARGET,TARGET
+c790823b0521,地上占地面积大于 1500 m²或总建筑面积大于 3000 m²的单、多层制鞋、制衣、玩具及电子等类似用途的厂房应设置自动灭火系统,RuleClause,RuleClause
+6bb6df48693e,地上占地面积大于 1500 m²或总建筑面积大于 3000 m²的单、多层制鞋、制衣、玩具及电子等类似用途的厂房,COND,COND
+1b6447db5456,地上占地面积,PROP,PROP
+4d4cbee982ec,1500 m²,VAL,VAL
+c666830aa469,3000 m²,VAL,VAL
+a7989b43d160,地上占地面积大于 1500 m²,Entity,Entity
+50d055390139,总建筑面积大于 3000 m²,Entity,Entity
+c9f5871a72ba,占地面积大于 1500 m²的地上木器厂房,SUB,SUB
+fb1163760856,占地面积大于 1500 m²的地上木器厂房设置自动灭火系统,TARGET,TARGET
+f53fbe5e0860,8.1.8-3,REF,REF
+32022772c1ee,建筑面积大于 500 m²的地下或半地下丙类生产场所,SUB,SUB
+9d02450329cd,设置自动灭火系统,PROP,PROP
+611d9d8f7b42,建筑面积大于 500 m²的地下或半地下丙类生产场所设置自动灭火系统,TARGET,TARGET
+d0e301f62b39,建筑面积大于 500 m²,COND,COND
+8347d8ebe84d,地下或半地下丙类生产场所,COND,COND
+079f73ee4e43,每座占地面积大于 1000 m²的棉、毛、丝、麻、化纤、毛皮及其制品的地上仓库,SUB,SUB
+14bb58269118,1000 m²,VAL,VAL
+99c9ec30dbeb,每座占地面积大于 1000 m²的棉、毛、丝、麻、化纤、毛皮及其制品的地上仓库设置自动灭火系统,TARGET,TARGET
+f49a0871d813,除占地面积不大于 2000 m²的单层棉花仓库外,COND,COND
+21ca58b3f8d2,每座占地面积大于 1000 m²的棉、毛、丝、麻、化纤、毛皮及其制品的地上仓库应设置自动灭火系统,TARGET,TARGET
+c92b82ddc079,占地面积不大于 2000 m²的单层棉花仓库,SUB,SUB
+6ab02b46d246,2000 m²,VAL,VAL
+6385084e41ba,棉、毛、丝、麻、化纤、毛皮及其制品,SUB,SUB
+608e12059b8a,棉花,SUB,SUB
+397c1340ed7c,毛,SUB,SUB
+ea90257736a7,丝,SUB,SUB
+05a10be0022b,麻,SUB,SUB
+0afa6cf59ece,化纤,SUB,SUB
+c6fe49aaa9f0,毛皮及其制品,SUB,SUB
+e8143085974c,每座占地面积大于600 m²的地上火柴仓库,SUB,SUB
+f77ffae8e7fa,600 m²,VAL,VAL
+2fb0244ebdfa,每座占地面积大于600 m²的地上火柴仓库设置自动灭火系统,TARGET,TARGET
+e9ba629d466d,地上火柴仓库,SUB,SUB
+48fe9bc83682,自动灭火系统,VAL,VAL
+41950fa4e265,邮政建筑内建筑面积大于500 m²的地上空邮袋库,SUB,SUB
+c7a617e3712a,邮政建筑内建筑面积大于500 m²的地上空邮袋库设置自动灭火系统,TARGET,TARGET
+f87d546b26d0,建筑面积大于500 m²,COND,COND
+aad588a1fbaa,500 m²,VAL,VAL
+cea690add306,设计温度高于0℃的地上高架冷库,SUB,SUB
+1b91d9d5eaca,设计温度,PROP,PROP
+c34784ae4106,高于,COMP,COMP
+e5e9075250ce,0℃,VAL,VAL
+fb17295d35d2,设计温度高于0℃且每个防火分区建筑面积大于1500 m²的地上非高架冷库,SUB,SUB
+5e33503dd873,每个防火分区建筑面积,PROP,PROP
+3bc125f0dc1a,设计温度高于0℃的地上高架冷库和设计温度高于0℃且每个防火分区建筑面积大于1500 m²的地上非高架冷库设置自动灭火系统,TARGET,TARGET
+3502a0729147,冷库,SUB,SUB
+4a334998af66,其他每座占地面积大于1500 m²或总建筑面积大于 3000 m²的单、多层丙类仓库,SUB,SUB
+601e6bfcaca2,其他每座占地面积大于1500 m²或总建筑面积大于 3000 m²的单、多层丙类仓库设置自动灭火系统,TARGET,TARGET
+69c4f5227911,占地面积大于1500 m²,COND,COND
+9bdc561479c8,总建筑面积大于3000 m²,COND,COND
+eab3552328a7,单、多层丙类仓库,SUB,SUB
+a7e7e0528e13,地下或半地下总建筑面积大于500 m²的丙类仓库,SUB,SUB
+3a21a28e0a28,地下或半地下总建筑面积大于500 m²的丙类仓库设置自动灭火系统,TARGET,TARGET
+badc6d9ddcfa,地下或半地下总建筑面积大于500 m²的丙类仓库应设置自动灭火系统,RuleClause,RuleClause
+41dfbe72749e,地下或半地下总建筑面积大于500 m²的丙类仓库,COND,COND
+27de77b921ca,地下或半地下,SUB,SUB
+8f80efc32b6e,总建筑面积大于500 m²,PROP,PROP
+582aa7c6c6bd,大于500 m²,VAL,VAL
+c04d18a5b5e9,建筑高度大于 100m 的住宅建筑,SUB,SUB
+45cac3aee7a4,100m,VAL,VAL
+973d40782aa8,建筑高度大于 100m 的住宅建筑设置自动灭火系统,TARGET,TARGET
+4af2dc73a357,建筑高度大于 100m 的住宅建筑应设置自动灭火系统,TARGET,TARGET
+1369405f2c26,建筑高度大于 100m,COND,COND
+8c6e53c7bf3e,任一层建筑面积大于 1500 m²或总建筑面积大于 3000 m²的单、多层展览建筑、商店建筑、餐饮建筑和旅馆建筑,COND,COND
+5ae092ef5e3d,应设置自动灭火系统,TARGET,TARGET
+5f3b1fd1e786,设置自动灭火系统,TARGET,TARGET
+2f566e9b7d65,任一层建筑面积大于 1500 m²,TARGET,TARGET
+1b8d9c59b77c,总建筑面积大于 3000 m²,TARGET,TARGET
+633b4d0a54e4,单、多层展览建筑,SUB,SUB
+37aaa634fbf4,商店建筑,SUB,SUB
+5f7c383af5c5,餐饮建筑,SUB,SUB
+fff6c34d9519,旅馆建筑,SUB,SUB
+9cef0de49bfa,自动灭火系统,SUB,SUB
+681afb89b20c,单、多层展览建筑、商店建筑、餐饮建筑和旅馆建筑,SUB,SUB
+764ea4f20150,中型和大型幼儿园,SUB,SUB
+0c75669300ce,单、多层病房楼,SUB,SUB
+2486bfbef0f4,门诊楼,SUB,SUB
+d4fdddfc84f1,手术部,SUB,SUB
+dcf0d0bee7e1,大于1500 m²,VAL,VAL
+478802e66abd,大于3000 m²,VAL,VAL
+b9a292c9dd43,任一层建筑面积大于1500 m²或总建筑面积大于3000 m²,COND,COND
+14ba4291207b,单、多层病房楼、门诊楼和手术部应设置自动灭火系统,TARGET,TARGET
+603910aaf689,或,LOG,LOG
+d6c769989d6e,任一层建筑面积大于1500 m²,TARGET,TARGET
+af245dcecda7,总建筑面积大于3000 m²,TARGET,TARGET
+65889aa6bb12,设置具有送回风道(管)系统的集中空气调节系统且总建筑面积大于 3000 m²的其他单、多层公共建筑,SUB,SUB
+fe69bf8bf4cf,应设置自动灭火系统,PROP,PROP
+37d94686393e,设置具有送回风道(管)系统的集中空气调节系统且总建筑面积大于 3000 m²的其他单、多层公共建筑应设置自动灭火系统,TARGET,TARGET
+4b6a521e6fb9,除本条上述规定外,COND,COND
+074174f6706f,设置具有送回风道(管)系统的集中空气调节系统,SUB,SUB
+7efc92aed00a,总建筑面积大于 3000 m²,SUB,SUB
+f4eadd5d1863,总建筑面积大于 500 m²的地下或半地下商店,SUB,SUB
+f7dc618823ca,总建筑面积大于 500 m²的地下或半地下商店设置自动灭火系统,TARGET,TARGET
+1628a569fb3e,总建筑面积大于 500 m²的地下或半地下商店应设置自动灭火系统,RuleClause,RuleClause
+800fe8740bc1,总建筑面积大于 500 m²,COND,COND
+8691d0a85be9,地下商店,SUB,SUB
+1f15a8752a2a,半地下商店,SUB,SUB
+181707c43152,商店,SUB,SUB
+ec5a950f49d5,地上歌舞娱乐放映游艺场所,SUB,SUB
+fef672bc58e9,地上歌舞娱乐放映游艺场所设置自动灭火系统,TARGET,TARGET
+3c3ff9809384,多层建筑第一层至第三层,SUB,SUB
+60e1bebffec1,楼层建筑面积,PROP,PROP
+e7fcf806fbac,设置在多层建筑第一层至第三层且楼层建筑面积大于300 m²,COND,COND
+1b56acb33d96,地上歌舞娱乐放映游艺场所应设置自动灭火系统,TARGET,TARGET
+31676e89da67,设置在多层建筑第一层至第三层,COND,COND
+014e710812aa,楼层建筑面积大于300 m²,COND,COND
+735b58f223d6,建筑面积大于 1000 m²且平时使用的人民防空工程,SUB,SUB
+523c8accbd02,建筑面积大于 1000 m²且平时使用的人民防空工程设置自动灭火系统,TARGET,TARGET
+98c0bf5d7a27,建筑面积大于 1000 m²且平时使用,COND,COND
+b6e7cd84c528,建筑面积大于 1000 m²,COND,COND
+9b0f8c753ac9,建筑面积大于 100 m²且生产或使用硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维的场所,SUB,SUB
+261318356737,100 m²,VAL,VAL
+bb9462d9ac10,生产或使用硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维,PROP,PROP
+6a8455df0fbf,硝化棉,VAL,VAL
+53deb076f0a2,喷漆棉,VAL,VAL
+5c0a7bb5eaf3,火胶棉,VAL,VAL
+68770704195e,赛璐珞胶片,VAL,VAL
+0e47ee1b164a,硝化纤维,VAL,VAL
+18bc7e436043,建筑面积大于 100 m²且生产或使用硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维的场所设置雨淋灭火系统,TARGET,TARGET
+491d0b668451,设置雨淋灭火系统,PROP,PROP
+738fa14e5787,雨淋灭火系统,VAL,VAL
+726b788bc4dd,建筑面积大于 100 m²,COND,COND
+b04f1e3e8c68,生产或使用硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维,COND,COND
+765f2cd91c8b,8.1.11-2,REF,REF
+1ebbac6797b5,建筑面积大于 100 m²且生产或使用硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维的场所,COND,COND
+f84e7ac95264,硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维库房,SUB,SUB
+512e1e33e306,60 m²,VAL,VAL
+1071657654c8,储存量,PROP,PROP
+f3cbbd675d86,2t,VAL,VAL
+72e7bcee2e81,硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维库房设置雨淋灭火系统,TARGET,TARGET
+e0ab37f85e99,建筑面积大于 60 m²或储存量大于 2t,COND,COND
+d7bf751ea609,硝化棉、喷漆棉、火胶棉、赛璐珞胶片、硝化纤维库房应设置雨淋灭火系统,TARGET,TARGET
+a79425f0e936,建筑面积大于 60 m²,TARGET,TARGET
+12d4555d6c19,储存量大于 2t,TARGET,TARGET
+26804e61b966,雨淋灭火系统,SUB,SUB
+4de7b7104a19,建筑面积大于或等于 400 m²的演播室,SUB,SUB
+53758712ee07,大于或等于,COMP,COMP
+d28cabe4803a,400 m²,VAL,VAL
+4a569876efa3,建筑面积大于或等于 500 m²的电影摄影棚,SUB,SUB
+85efb9236a5b,建筑面积大于或等于 400 m²的演播室和建筑面积大于或等于 500 m²的电影摄影棚设置雨淋灭火系统,TARGET,TARGET
+9bcf69583a93,8.1.11-7,REF,REF
+f1cc0f476033,建筑面积大于或等于 400 m²的演播室和建筑面积大于或等于 500 m²的电影摄影棚,COND,COND
+90a67230555b,建筑面积大于或等于 400 m²的演播室和建筑面积大于或等于 500 m²的电影摄影棚,SUB,SUB
+008fddf5b687,建筑面积大于 300 m²，且经常有人停留或可燃物较多的地上丙类生产场所,SUB,SUB
+d4f374b2d7bb,应采取排烟等烟气控制措施,PROP,PROP
+ae0852bf986d,排烟等烟气控制措施,VAL,VAL
+7dc46a385c90,建筑面积大于 300 m²，且经常有人停留或可燃物较多的地上丙类生产场所，丙类厂房内建筑面积大于 30 m²，且经常有人停留或可燃物较多的地上房间,TARGET,TARGET
+091ed7f5f9be,丙类厂房内建筑面积大于 30 m²，且经常有人停留或可燃物较多的地上房间,SUB,SUB
+b3d8143a12b6,经常有人停留或可燃物较多,COND,COND
+733fd9d6c8ed,地上,COND,COND
+c745ba1720d2,丙类生产场所,SUB,SUB
+3a91ff66bd59,丙类厂房内建筑面积大于 30 m²,COND,COND
+3c5d8cfc471a,丙类厂房内房间,SUB,SUB
+37935ee0a6d0,建筑面积大于100 m²的地下或半地下丙类生产场所,SUB,SUB
+c08abc112d89,排烟等烟气控制措施,PROP,PROP
+8ae20726b2d5,大于100 m²,VAL,VAL
+b7b2a5d721e4,建筑面积大于100 m²的地下或半地下丙类生产场所采取排烟等烟气控制措施,TARGET,TARGET
+6c5e61fcd892,建筑面积大于100 m²的地下或半地下丙类生产场所应采取排烟等烟气控制措施,RuleClause,RuleClause
+8ca81a3dd1c0,其他建筑面积大于5000 m²的地上丁类生产场所,SUB,SUB
+86c699bd6588,5000 m²,VAL,VAL
+aaa2cb083385,其他建筑面积大于5000 m²的地上丁类生产场所采取排烟等烟气控制措施,TARGET,TARGET
+bd82812c5bc7,除高温生产工艺的丁类厂房外,COND,COND
+c85f506501f2,其他建筑面积大于5000 m²的地上丁类生产场所应采取排烟等烟气控制措施,TARGET,TARGET
+7a16f670b197,建筑面积大于 1000 m²的地下或半地下丁类生产场所,SUB,SUB
+cc7f8ae289b2,大于 1000 m²,VAL,VAL
+c97c5602c5ec,建筑面积大于 1000 m²的地下或半地下丁类生产场所采取排烟等烟气控制措施,TARGET,TARGET
+28569b62d00e,建筑面积大于 1000 m²的地下或半地下丁类生产场所应采取排烟等烟气控制措施,TARGET,TARGET
+deabc78545d1,建筑面积大于 300 m²的地上丙类库房,SUB,SUB
+65a1e95bc1c4,地上丙类库房,SUB,SUB
+83d2d29a8424,建筑面积大于 300 m²的地上丙类库房采取排烟等烟气控制措施,TARGET,TARGET
+702b9ce3d5a3,建筑面积大于 300 m²的地上丙类库房,COND,COND
+6e0a15e72fbb,排烟等烟气控制措施,SUB,SUB
+0f9ef3ba2a69,烟气控制措施,SUB,SUB
+a0417bc74167,地下或半地下、地上第四层及以上楼层,VAL,VAL
+91af21b26bf5,房间总建筑面积,PROP,PROP
+dd8c8cd10840,歌舞娱乐放映游艺场所采取排烟等烟气控制措施,TARGET,TARGET
+21af6d44c10c,设置在地下或半地下、地上第四层及以上楼层的歌舞娱乐放映游艺场所设置在其他楼层且房间总建筑面积大于100 m²的歌舞娱乐放映游艺场所,COND,COND
+02712bcb0b96,设置在地下或半地下、地上第四层及以上楼层,COND,COND
+9d2ddf657f7a,设置在其他楼层且房间总建筑面积大于100 m²,COND,COND
+12d19d08388d,设置在其他楼层,COND,COND
+1c9e0099bf1a,房间总建筑面积大于100 m²,COND,COND
+0b6b97ba7fcd,公共建筑内建筑面积大于100 m²且经常有人停留的房间,SUB,SUB
+4a893d4b8440,公共建筑内建筑面积大于100 m²且经常有人停留的房间应采取排烟等烟气控制措施,TARGET,TARGET
+fde210583334,公共建筑内建筑面积大于100 m²且经常有人停留的房间,COND,COND
+4e4b70d6f191,建筑面积大于100 m²,COND,COND
+8a57c9277a36,经常有人停留,COND,COND
+42ce6763e954,公共建筑内建筑面积大于300 m²且可燃物较多的房间,SUB,SUB
+eec9df183942,可燃物情况,PROP,PROP
+5f120d7e47c2,较多,VAL,VAL
+ea123f66cec6,建筑面积大于300 m²,TARGET,TARGET
+0d558c2e059c,可燃物较多,TARGET,TARGET
+47f2e0437272,采取排烟等烟气控制措施,TARGET,TARGET
+af9f25e049d6,公共建筑内,COND,COND
+a4fdf31a784b,建筑高度大于32 m的厂房或仓库内长度大于20m的疏散走道,COND,COND
+830c16c5c31f,应采取排烟等烟气控制措施,TARGET,TARGET
+27c4a544999b,其他厂房或仓库内长度大于 40m的疏散走道,COND,COND
+e1fe49ed7515,民用建筑内长度大于20m的疏散走道,COND,COND
+a9148c4de5b2,厂房或仓库,SUB,SUB
+9344c7418ace,32 m,VAL,VAL
+6d56dd8b40f6,敞开式汽车库,SUB,SUB
+661d337ffdea,地下一层中建筑面积小于 1000 m²的汽车库,COND,COND
+df59958d763a,可不设置排烟设施,TARGET,TARGET
+254a2a666482,地下一层中建筑面积小于1000 m²的修车库,COND,COND
+55ffe2cb35a9,其他修车库,SUB,SUB
+60f00170a482,设置排烟设施,TARGET,TARGET
+1c4ba46179b8,排烟设施设置,PROP,PROP
+2fc295dd71fd,除敞开式汽车库、地下一层中建筑面积小于 1000 m²的汽车库、地下一层中建筑面积小于1000 m²的修车库外,COND,COND
+49bfaef0436e,其他汽车库、修车库应设置排烟设施,TARGET,TARGET
+c480801f3590,建筑面积大于 50 m²的房间,SUB,SUB
+ff0f5c4f1ea3,建筑面积大于 50 m²的房间设置排烟设施,TARGET,TARGET
+098ff5039ea8,排烟设施,PROP,PROP
+fbd3a2a6dd95,8.2.5-1,REF,REF
+c87b5e10f454,建筑面积大于 50 m²,COND,COND
+ae6fca5b5cef,区域,SUB,SUB
+98384c04ca10,区域设置排烟设施,TARGET,TARGET
+76e59d7603c9,房间的建筑面积不大于 50 m²，总建筑面积大于 200 m²的区域,COND,COND
+0ed6e2cc92ab,地下、半地下且建筑面积大于 1000 m²的丙类生产场所,SUB,SUB
+4b3925c45879,火灾自动报警系统,PROP,PROP
+b54c9ce9796f,地下、半地下且建筑面积大于 1000 m²的丙类生产场所设置火灾自动报警系统,TARGET,TARGET
+922ac8189550,地下、半地下且建筑面积大于 1000 m²的丙类仓库,SUB,SUB
+ca596af62dc6,地下、半地下且建筑面积大于 1000 m²的丙类仓库设置火灾自动报警系统,TARGET,TARGET
+78f53e31c48c,地下、半地下且建筑面积大于 1000 m²的丙类仓库应设置火灾自动报警系统,RuleClause,RuleClause
+bbcd1e0e3bd6,地下、半地下且建筑面积大于 1000 m²的丙类仓库,COND,COND
+b5c06400ff20,设置火灾自动报警系统,PROP,PROP
+39e7f67c0911,建筑高度大于 100m 的住宅建筑设置火灾自动报警系统,TARGET,TARGET
+b8bec3f9e44c,托儿所、幼儿园，老年人照料设施，任一层建筑面积大于500 m²或总建筑面积大于1000 m²的其他儿童活动场所,SUB,SUB
+4ba2ad557e10,托儿所、幼儿园，老年人照料设施，任一层建筑面积大于500 m²或总建筑面积大于1000 m²的其他儿童活动场所设置火灾自动报警系统,TARGET,TARGET
+ff631b7947e1,任一层建筑面积大于500 m²或总建筑面积大于1000 m²,COND,COND
+f7b391b711fd,其他儿童活动场所,SUB,SUB
+b27da1e0b7d7,任一层建筑面积大于500 m²,COND,COND
+7948c126a963,总建筑面积大于1000 m²,COND,COND
+2ab85ffa79cf,托儿所、幼儿园,SUB,SUB
+aa616b891e84,托儿所、幼儿园，老年人照料设施,SUB,SUB
+d744015e21bc,其他二类高层公共建筑内建筑面积大于50 m²的可燃物品库房,SUB,SUB
+eb4071e9288f,其他二类高层公共建筑内建筑面积大于500 m²的商店营业厅,SUB,SUB
+573f7c646c7a,其他一类高层公共建筑,SUB,SUB
+25eb279fc52b,应设置火灾自动报警系统,PROP,PROP
+e9f918d38118,其他二类高层公共建筑内建筑面积大于50 m²的可燃物品库房、建筑面积大于500 m²的商店营业厅，以及其他一类高层公共建筑设置火灾自动报警系统,TARGET,TARGET
+ae7b5248d0fa,其他二类高层公共建筑,SUB,SUB
+c7229d1c3918,其他二类高层公共建筑内建筑面积大于50 m²的可燃物品库房、建筑面积大于500 m²的商店营业厅,SUB,SUB
+4b988303aa7c,液化石油气钢瓶,SUB,SUB
+1c20939b468b,间距,PROP,PROP
+ea8f47104893,0.5m,VAL,VAL
+d082709a2b30,液化石油气钢瓶与灶具的间距不小于0.5m,TARGET,TARGET
+e6d3446a4919,灶具,SUB,SUB
